@@ -1,0 +1,179 @@
+!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Receitas da Rainha do Café</title>
+
+    <style>
+
+        body { font-family: Arial, sans-serif; background-color: #fffaf0; text-align: center; padding: 20px; }
+
+        
+
+        /* Controle das Abas */
+
+        .recipe-page { display: none; max-width: 500px; margin: 0 auto; border: 2px solid #ddd; padding: 20px; border-radius: 15px; background: white; }
+
+        .active { display: block; }
+
+
+        /* Estilização dos Botões Laranjas */
+
+        .btn-orange {
+
+            background-color: #FF8C00;
+
+            color: white;
+
+            border: none;
+
+            padding: 15px 25px;
+
+            font-weight: bold;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            margin-top: 20px;
+
+            text-transform: uppercase;
+
+        }
+
+        .btn-orange:hover { background-color: #e67e00; }
+
+        
+
+        img { max-width: 100%; border-radius: 10px; }
+
+        ul { text-align: left; display: inline-block; }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <section id="home" class="recipe-page active">
+
+        [span_0](start_span)<h1>RECEITAS DA RAINHA DO CAFÉ[span_0](end_span)</h1>
+
+        [span_1](start_span)<p>Ideias retiradas do TikTok e Instagram[span_1](end_span)</p>
+
+        [span_2](start_span)<button class="btn-orange" onclick="changeTab('shakshuka')">DESCOBRIR AGORA[span_2](end_span)</button>
+
+    </section>
+
+
+    <section id="shakshuka" class="recipe-page">
+
+        [span_3](start_span)<h2>MAKSHUKA[span_3](end_span)</h2>
+
+        [span_4](start_span)[span_5](start_span)<p>Ovos cozidos em um molho de tomate vibrante[span_4](end_span)[span_5](end_span).</p>
+
+        <h3>Receita:</h3>
+
+        <ul>
+
+            [span_6](start_span)<li>Refogue cebola, pimentão e alho[span_6](end_span).</li>
+
+            [span_7](start_span)<li>Adicione tomates pelados e temperos (cominho, páprica)[span_7](end_span).</li>
+
+            [span_8](start_span)<li>Quebre 3 a 4 ovos nos "buracos" do molho[span_8](end_span).</li>
+
+            [span_9](start_span)<li>Tampe por 5 min até a clara firmar[span_9](end_span).</li>
+
+        </ul>
+
+        <br>
+
+        [span_10](start_span)<button class="btn-orange" onclick="changeTab('congee')">DESCOBRIR OUTRO AGORA[span_10](end_span)!</button>
+
+    </section>
+
+
+    <section id="congee" class="recipe-page">
+
+        [span_11](start_span)<h2>CONGEE (CHINA)[span_11](end_span)</h2>
+
+        [span_12](start_span)[span_13](start_span)<p>Um "mingau" de arroz salgado, cura para dias de frio[span_12](end_span)[span_13](end_span).</p>
+
+        <h3>Receita:</h3>
+
+        <ul>
+
+            [span_14](start_span)<li>1 xícara de arroz para 7 de água ou caldo[span_14](end_span).</li>
+
+            [span_15](start_span)<li>Cozinhe por 45 min a 1 hora até desmanchar[span_15](end_span).</li>
+
+            [span_16](start_span)<li>Sirva com óleo de gergelim, shoyu e gengibre[span_16](end_span).</li>
+
+        </ul>
+
+        <br>
+
+        [span_17](start_span)<button class="btn-orange" onclick="changeTab('mexido')">DESCOBRIR OUTRO AGORA[span_17](end_span)!</button>
+
+    </section>
+
+
+    <section id="mexido" class="recipe-page">
+
+        [span_18](start_span)<h2>MEXIDO MINEIRO[span_18](end_span)</h2>
+
+        [span_19](start_span)<p>A arte de transformar sobras em um banquete[span_19](end_span).</p>
+
+        <ul>
+
+            [span_20](start_span)<li>Refogue linguiça ou carne com cebola e alho[span_20](end_span).</li>
+
+            [span_21](start_span)<li>Misture o feijão com caldo e o arroz de ontem[span_21](end_span).</li>
+
+            [span_22](start_span)<li>Adicione farinha de mandioca para dar liga[span_22](end_span).</li>
+
+        </ul>
+
+        <br>
+
+        [span_23](start_span)<button class="btn-orange" onclick="changeTab('affogato')">DESCOBRIR OUTRO AGORA[span_23](end_span)!</button>
+
+    </section>
+
+
+    <section id="affogato" class="recipe-page">
+
+        [span_24](start_span)<h2>AFFOGATO[span_24](end_span)</h2>
+
+        [span_25](start_span)<p>Sobremesa elegante: sorvete "afogado" em café quente[span_25](end_span).</p>
+
+        [span_26](start_span)<button class="btn-orange" onclick="changeTab('home')">VOLTAR AO INÍCIO[span_26](end_span)</button>
+
+    </section>
+
+
+    <script>
+
+        function changeTab(tabId) {
+
+            const tabs = document.querySelectorAll('.recipe-page');
+
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            window.scrollTo(0, 0);
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
